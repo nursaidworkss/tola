@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>TOLA: куртка из нитей света</title>
+<meta name="description" content="TOLA, концепт рекламной страницы для одежды: 3D-куртка сплетается из нитей света прямо в браузере.">
+<meta name="theme-color" content="#000000"><meta property="og:title" content="TOLA: куртка из нитей света"><meta property="og:description" content="Поверни, распусти на нити, выбери цвет и размер."><meta property="og:image" content="assets/poster.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='12'/%3E%3Cpath d='M4 9c6-5 10 11 16 6M4 13c6-5 10 6 16 1' fill='none' stroke='%23d4ff3a' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geologica:wght@300;400;500;700&display=swap">
+<link rel="preload" href="assets/jacket.bin?v=1" as="fetch" crossorigin>
+<link rel="stylesheet" href="css/style.css?v=7">
+</head>
+<body>
+<canvas id="scene" role="img" aria-label="Объёмная куртка из светящихся нитей"></canvas>
+<a class="skip" href="#wind" data-en="Skip to content">Перейти к содержанию</a>
+<header><a class="logo" href="#hero">TOLA</a>
+  <nav aria-label="Разделы"><a href="#wind" data-en="Wind">Ветер</a><a href="#thread" data-en="Thread">Нить</a><a href="#color" data-en="Colour">Цвет</a><a href="#size" data-en="Size">Размер</a></nav>
+  <div class="lang" role="group" aria-label="Язык / Language"><button type="button" data-lang="ru" aria-pressed="true">Рус</button><button type="button" data-lang="en" aria-pressed="false">Eng</button></div></header>
+<main>
+<section id="hero" data-s="hero"><h1 class="vh">TOLA</h1>
+  <div class="foot"><div><p class="lead" data-en="A jacket woven from light.">Куртка, сотканная из света.</p><p class="sub" data-en="Turn it. Unravel it. Weave it back.">Поверни её. Распусти на нити. Сотки обратно.</p></div>
+  <button type="button" class="btn" id="weave" aria-pressed="false"></button></div></section>
+<section id="wind" data-s="wind"><div class="box"><h2 data-en="The wind goes around">Ветер проходит мимо</h2><p data-en="High collar, dense fabric, a zip that closes all the way up. Blow harder.">Высокий ворот, плотная ткань, молния до самого верха. Подуй сильнее.</p>
+  <label class="rng"><span data-en="Wind strength">Сила ветра</span><output id="windO"></output><input type="range" id="windR" min="0" max="100" value="55"></label></div></section>
+<section id="thread" data-s="thread"><div class="box right"><h2 data-en="Inside, only thread">Внутри только нить</h2><p data-en="160 threads, each one running around the jacket without a single break. In Uzbek, “tola” means thread.">160 нитей, и каждая обходит куртку без единого разрыва. «Tola» по-узбекски и значит нить.</p>
+  <label class="rng"><span data-en="Fabric">Ткань</span><output id="matO"></output><input type="range" id="matR" min="0" max="100" value="0"></label></div></section>
+<section id="color" data-s="color"><h2 class="mid" data-en="Choose your light">Выбери свой свет</h2><div class="sw" role="group" aria-label="Цвет куртки"></div></section>
+<section id="size" data-s="size"><div class="box"><h2 data-en="Stop guessing your size">Не гадай с размером</h2><p data-en="Measure around your chest, over a T-shirt.">Измерь обхват груди поверх футболки.</p>
+  <label class="rng"><span data-en="Chest">Обхват груди</span><output id="chO"></output><input type="range" id="chR" min="84" max="120" value="98"></label>
+  <div class="seg" role="group" aria-label="Посадка"><button type="button" data-f="0" aria-pressed="true" data-en="Fitted">По фигуре</button><button type="button" data-f="1" aria-pressed="false" data-en="Loose">Свободно</button></div>
+  <p class="res"><span data-en="Your size">Твой размер</span><b id="sz" aria-live="polite"></b></p></div></section>
+<section id="end" data-s="end"><div class="fin"><h2 data-en="Thread can become anything">Из нити можно соткать что угодно</h2><p data-en="TOLA is a concept, and this jacket hasn’t been sewn yet. But I can build a page like this for your clothes.">TOLA придуман как концепт, такую куртку ещё не сшили. А вот такую страницу для твоей одежды сделаю.</p><a class="btn" id="tg" target="_blank" rel="noopener" data-en="Message on Telegram">Написать в Telegram</a></div></section>
+</main>
+<script src="js/config.js?v=7"></script><script src="js/scene.js?v=7"></script><script src="js/app.js?v=7"></script>
+</body></html>
